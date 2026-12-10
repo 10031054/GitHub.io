@@ -1,0 +1,25 @@
+body {
+    font-family: system-ui, sans-serif;
+    padding: 24px;
+    color: pink;
+}
+
+#greeting {
+    color: pink;
+}
+
+button {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    cursor: pointer;
+}
+body {
+  background-color: rgb(91, 50, 106);
+}
+a {
+  color: pink; /* Changes all links to pink */
+}
+p {
+  font-size: 15px;
+}
